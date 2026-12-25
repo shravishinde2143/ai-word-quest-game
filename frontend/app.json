@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "AI WORD QUEST",
+    "slug": "ai-word-quest",
+    "scheme": "aiwordquest",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#121213",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aiwordquest.app"
+    },
+    "android": {
+      "package": "com.aiwordquest.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#121213"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
